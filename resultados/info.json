@@ -1,0 +1,11 @@
+{
+  "fonte": "Malha sintética georreferenciada (Jundiaí-SP)",
+  "vertices": 1583,
+  "arcos": 3980,
+  "grau_medio_saida": 2.5142135186355024,
+  "arcos_mao_unica_%": 46.030150753768844,
+  "extensao_km": 468.7453518681156,
+  "grau_medio_nao_direcionado": 3.67150979153506,
+  "cpu": "x86_64",
+  "python": "3.13.18"
+}
